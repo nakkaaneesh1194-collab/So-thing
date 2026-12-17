@@ -2,7 +2,7 @@
 
 Cork7 is a static browser game. Its HTML, styles, JavaScript bundles, and game assets are served directly; there is no package installation or build step in this repository.
 
-The checked-in asset URLs support the GitHub Pages project site at `/So-thing/`; keep asset references relative when updating the static bundles. The optional corduroy-detail worker is not included, so it remains disabled. Legacy update notes without shipped thumbnails use the built-in icon fallback.
+The checked-in asset URLs support the GitHub Pages project site at `/So-thing/`; keep asset references relative when updating the static bundles. Keep the root `.nojekyll` marker so GitHub Pages publishes the `_next/` assets. The optional corduroy-detail worker is not included, so it remains disabled. Legacy update notes without shipped thumbnails use the built-in icon fallback.
 
 ## Music in the game
 
