@@ -2,6 +2,8 @@
 
 Cork7 is a static browser game. Its HTML, styles, JavaScript bundles, and game assets are served directly; there is no package installation or build step in this repository.
 
+The checked-in asset URLs support the GitHub Pages project site at `/So-thing/`; keep asset references relative when updating the static bundles. The optional corduroy-detail worker is not included, so it remains disabled. Legacy update notes without shipped thumbnails use the built-in icon fallback.
+
 ## Music in the game
 
 Open the Pocket from the music/chat control in the game, choose a music service, and paste a YouTube, YouTube Music, Spotify, or SoundCloud song or playlist link. Spotify playlists use the full-height Spotify embed, and playback continues if you close the Pocket. Spotify may require sign-in; track length and availability are controlled by Spotify. The selected link is saved in the current browser.
